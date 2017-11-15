@@ -1,6 +1,4 @@
-# RoadMap
-
-## General
+# General
 - [x] Init
 - [ ] Connect and write answers to Google Sheets
 - [ ] Registration
@@ -12,5 +10,5 @@
 - [ ] Fragments - images and audio
 - [ ] Loading game from Google Docs
 
-## Experimental
+# Experimental
 - [ ] Defence from googling
